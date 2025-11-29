@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="g1" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#7B61FF"/>
+    </linearGradient>
+    <style>
+      .bg{fill:#000000}
+      .fg{fill:#ffffff}
+      .accent{fill:url(#g1)}
+    </style>
+  </defs>
+  <!-- circular badge -->
+  <circle cx="60" cy="60" r="54" class="bg"/>
+
+  <!-- vinyl / wave mark: split black/white semicircle + note -->
+  <path d="M60 12 A48 48 0 0 1 108 60 L60 60 Z" class="fg"/>
+
+  <!-- stylized note with neon accent -->
+  <g transform="translate(30,22) scale(0.9)">
+    <rect x="36" y="8" width="6" height="34" rx="3" class="accent"/>
+    <ellipse cx="40" cy="46" rx="12" ry="8" class="accent"/>
+    <path d="M36 8 C36 0 52 0 52 8 L52 40" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.08"/>
+  </g>
+
+  <!-- wordmark small (for testing, not primary) -->
+  <text x="60" y="104" font-family="Poppins, Inter, sans-serif" font-size="8" fill="#ffffff" text-anchor="middle">Black &amp; White Music</text>
+</svg>
